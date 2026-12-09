@@ -502,7 +502,7 @@ Almost one thousand two hundred years ago, a large boat traveled thousands of ki
 
 // 7. Câu hỏi
 const questions = [
-    // PART 1 (Questions 1-7 with images)
+    // PART 1 (Questions 1-7 with images) - options không hiển thị, học sinh chọn A/B/C theo ảnh
     { num: 1, part: 1, type: 'image', text: 'What did the teacher tell the students to do?', options: { A: 'Stay inside', B: 'Put on coats and hats', C: 'Go outside to play' } },
     { num: 2, part: 1, type: 'image', text: 'What did the teacher tell the students to do?', options: { A: 'Line up at the door', B: 'Go to classroom', C: 'Continue playing' } },
     { num: 3, part: 1, type: 'image', text: 'What did the teacher tell the students to do?', options: { A: 'Clean the classroom', B: 'Fill bowls with water', C: 'Do homework' } },
@@ -702,15 +702,29 @@ function renderQuestions() {
             html += `<div class="bg-green-600 text-white p-4 rounded-xl mb-6 mt-8"><h3 class="text-2xl font-bold text-center">${partTitles[currentPart]}</h3></div>`;
         }
         html += `<div class="border-2 border-green-200 rounded-xl p-6 mb-6 bg-gray-50"><div class="flex gap-4"><div class="flex-shrink-0"><div class="w-10 h-10 bg-green-600 text-white rounded-full flex items-center justify-center font-bold">${q.num}</div></div><div class="flex-1">`;
-        if (q.type === 'image' && questionImages[q.num]) {
-            html += `<div class="question-image"><img src="${questionImages[q.num]}" alt="Question ${q.num}"></div>`;
+        
+        if (q.type === 'image') {
+            // PART 1: chỉ hiện ảnh + nút A/B/C
+            if (questionImages[q.num]) {
+                html += `<div class="question-image"><img src="${questionImages[q.num]}" alt="Question ${q.num}"></div>`;
+            }
+            html += `<p class="text-gray-500 text-center mt-2 mb-2">🎧 Nghe và chọn hình đúng</p>`;
+            html += `<div class="grid grid-cols-3 gap-3 mt-2">`;
+            ['A', 'B', 'C'].forEach(key => {
+                html += `<label class="flex items-center justify-center gap-2 p-4 rounded-lg cursor-pointer transition-all bg-white border-2 border-gray-300 hover:bg-green-50 answer-option" data-question="${q.num}" data-answer="${key}"><input type="radio" name="q${q.num}" value="${key}" onchange="handleAnswer(${q.num}, '${key}')" class="w-5 h-5 text-green-600"><span class="font-bold text-2xl text-green-700">${key}</span></label>`;
+            });
+            html += `</div>`;
+        } else {
+            // PART 2-4: hiện câu hỏi + đáp án chữ
+            if (q.text) html += `<p class="text-gray-800 mb-4 text-lg font-semibold mt-4">${q.text}</p>`;
+            html += `<div class="space-y-2 mt-4">`;
+            Object.entries(q.options).forEach(([key, value]) => {
+                html += `<label class="flex items-start gap-3 p-4 rounded-lg cursor-pointer transition-all bg-white border-2 border-gray-300 hover:bg-green-50 answer-option" data-question="${q.num}" data-answer="${key}"><input type="radio" name="q${q.num}" value="${key}" onchange="handleAnswer(${q.num}, '${key}')" class="mt-1 w-5 h-5 text-green-600"><span class="flex-1 text-gray-700"><span class="font-semibold text-green-700">${key}.</span> ${value}</span></label>`;
+            });
+            html += `</div>`;
         }
-        if (q.text) html += `<p class="text-gray-800 mb-4 text-lg font-semibold mt-4">${q.text}</p>`;
-        html += `<div class="space-y-2 mt-4">`;
-        Object.entries(q.options).forEach(([key, value]) => {
-            html += `<label class="flex items-start gap-3 p-4 rounded-lg cursor-pointer transition-all bg-white border-2 border-gray-300 hover:bg-green-50 answer-option" data-question="${q.num}" data-answer="${key}"><input type="radio" name="q${q.num}" value="${key}" onchange="handleAnswer(${q.num}, '${key}')" class="mt-1 w-5 h-5 text-green-600"><span class="flex-1 text-gray-700"><span class="font-semibold text-green-700">${key}.</span> ${value}</span></label>`;
-        });
-        html += `</div></div></div></div>`;
+        
+        html += `</div></div></div>`;
     });
     container.innerHTML = html;
 }
@@ -872,17 +886,34 @@ function renderReview() {
         const userAnswer = answers[q.num];
         const correctAnswer = correctAnswers[q.num];
         const isCorrect = userAnswer === correctAnswer;
-        html += `<div class="border-2 ${isCorrect ? 'border-green-500 bg-green-50' : 'border-red-500 bg-red-50'} rounded-xl p-6 mb-6"><div class="flex gap-4"><div class="w-10 h-10 ${isCorrect ? 'bg-green-600' : 'bg-red-600'} text-white rounded-full flex items-center justify-center font-bold">${q.num}</div><div class="flex-1">`;
-        if (q.type === 'image' && questionImages[q.num]) html += `<div class="question-image"><img src="${questionImages[q.num]}"></div>`;
-        if (q.text) html += `<p class="text-gray-800 mb-4 text-lg font-semibold">${q.text}</p>`;
-        html += '<div class="space-y-2">';
-        Object.entries(q.options).forEach(([key, value]) => {
-            let cls = 'bg-white border-gray-300';
-            if (key === correctAnswer && key === userAnswer) cls = 'correct-answer';
-            else if (key === userAnswer) cls = 'wrong-answer';
-            html += `<div class="flex items-start gap-3 p-4 rounded-lg border-2 ${cls}"><span class="flex-1 text-gray-700"><span class="font-semibold text-green-700">${key}.</span> ${value}</span></div>`;
-        });
-        html += '</div></div></div></div>';
+        html += `<div class="border-2 ${isCorrect ? 'border-green-500 bg-green-50' : 'border-red-500 bg-red-50'} rounded-xl p-6 mb-6"><div class="flex gap-4"><div class="w-10 h-10 ${isCorrect ? 'bg-green-600' : 'bg-red-600'} text-white rounded-full flex items-center justify-center font-bold flex-shrink-0">${q.num}</div><div class="flex-1">`;
+        
+        if (q.type === 'image') {
+            // PART 1: ảnh + A/B/C
+            if (questionImages[q.num]) html += `<div class="question-image"><img src="${questionImages[q.num]}" alt="Question ${q.num}"></div>`;
+            html += '<div class="grid grid-cols-3 gap-3 mt-2">';
+            ['A', 'B', 'C'].forEach(key => {
+                let cls = 'bg-white border-gray-300';
+                if (key === correctAnswer && key === userAnswer) cls = 'correct-answer';
+                else if (key === userAnswer) cls = 'wrong-answer';
+                else if (key === correctAnswer) cls = 'correct-answer';
+                html += `<div class="flex items-center justify-center p-4 rounded-lg border-2 ${cls}"><span class="font-bold text-2xl text-green-700">${key}</span></div>`;
+            });
+            html += '</div>';
+        } else {
+            // PART 2-4
+            if (q.text) html += `<p class="text-gray-800 mb-4 text-lg font-semibold">${q.text}</p>`;
+            html += '<div class="space-y-2">';
+            Object.entries(q.options).forEach(([key, value]) => {
+                let cls = 'bg-white border-gray-300';
+                if (key === correctAnswer && key === userAnswer) cls = 'correct-answer';
+                else if (key === userAnswer) cls = 'wrong-answer';
+                html += `<div class="flex items-start gap-3 p-4 rounded-lg border-2 ${cls}"><span class="flex-1 text-gray-700"><span class="font-semibold text-green-700">${key}.</span> ${value}</span></div>`;
+            });
+            html += '</div>';
+        }
+        
+        html += '</div></div></div>';
     });
     container.innerHTML = html;
 }
