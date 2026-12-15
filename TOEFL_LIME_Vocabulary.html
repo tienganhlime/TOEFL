@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LIME • TOEFL Vocabulary Quest</title><style>
+*{box-sizing:border-box} :root{--ink:#29344d;--muted:#65738b;--green:#16785b;--light:#e3f8e9;--purple:#7655b4;--border:#e4e7ee} body{margin:0;background:radial-gradient(ellipse at top left,#dff9e6,transparent 45%),radial-gradient(ellipse at top right,#e9e1ff,transparent 45%),#f7f9fe;color:var(--ink);font:600 18px/1.5 'Nunito','Segoe UI',Arial,sans-serif}button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0;transition:.15s}button:hover:not(:disabled){transform:translateY(-2px)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8b68e2;outline-offset:2px}button:disabled{cursor:default} .shell{max-width:1160px;margin:auto;padding:24px 22px 36px}.brand{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:850;color:var(--green)}.brandmark{width:40px;height:40px;display:grid;place-items:center;background:#b8efd0;border-radius:14px;font-size:24px}.hero{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:22px 0;background:linear-gradient(115deg,#c5f2d5,#e2f0ff 65%,#e9deff);padding:30px 34px;border-radius:30px;box-shadow:0 8px 0 #dfe8ed}.hero h1{font-size:clamp(28px,4.5vw,48px);line-height:1.13;margin:8px 0 12px;letter-spacing:-1.5px}.hero p{margin:0;color:#4d6073}.eyebrow{font-size:13px;letter-spacing:1.7px;color:var(--green);font-weight:900}.mascot{font-size:80px;background:#ffffffaa;border-radius:32px;width:130px;height:130px;display:grid;place-items:center;flex:none;transform:rotate(6deg)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 16px}.stat{background:white;border:1px solid var(--border);border-radius:20px;padding:14px 18px;display:flex;align-items:center;gap:12px}.stat i{font-style:normal;font-size:28px}.stat b{display:block;font-size:24px;line-height:1.2}.stat small{color:var(--muted);font-size:14px}.nav{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}.nav button{padding:11px 18px;background:white;border:1px solid var(--border);border-radius:15px;font-size:17px;font-weight:750}.nav button.active{background:#16785b;color:white;box-shadow:0 4px 0 #0f5a43}.panel{background:white;border:1px solid var(--border);border-radius:26px;padding:25px;box-shadow:0 6px 24px #35456b0a}.panel h2{margin:0 0 6px;font-size:28px;line-height:1.25}.sub{color:var(--muted);margin:4px 0 18px;font-size:16px}.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:15px 0}.controls label{font-size:15px;color:var(--muted)}select,input{border:1px solid #d8dfea;background:#f9fbff;padding:11px 13px;border-radius:12px;min-width:0}input[type=search]{flex:1;min-width:180px}.alphabet{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0}.alphabet button{background:#edf2ff;color:#46577e;border-radius:10px;padding:6px 11px;font-size:15px}.alphabet button.active{background:#7655b4;color:white}.alphabet button:disabled{opacity:.3}.words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.word{display:flex;align-items:center;gap:12px;padding:13px 14px;border:1px solid #e6ebf2;border-radius:15px;background:#fbfcff;min-width:0}.word .details{flex:1;min-width:0}.word b{font-size:20px;color:#2d415f;overflow-wrap:anywhere}.word p{margin:3px 0 0;color:#526078;font-size:16px}.tag{font-size:12px;color:#7150a3;background:#f0e8ff;border-radius:8px;padding:3px 7px;white-space:nowrap;display:inline-block}.audio,.star{padding:8px 11px;background:#e7f6ed;border-radius:12px;font-size:20px;flex:none}.star{background:#fff5dc;color:#a0781b}.star.on{background:#ffe6a3;color:#895d00}.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}.primary,.secondary{border-radius:14px;padding:12px 20px;font-weight:850;background:#16785b;color:#fff;box-shadow:0 4px 0 #0e5941}.secondary{background:#eeebfc;color:#6646a4;box-shadow:0 4px 0 #dcd4f4}.primary:disabled,.secondary:disabled{opacity:.5;box-shadow:none}.progress{height:12px;border-radius:10px;background:#eaf0f4;overflow:hidden;margin:12px 0 22px}.progress span{display:block;height:100%;background:linear-gradient(90deg,#36b88a,#8ed96d);transition:width .3s;border-radius:10px}.qhead{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:15px;color:var(--muted)}.question{background:#f1f6ff;border-radius:22px;padding:26px 16px;text-align:center;margin:14px 0 20px}.question strong{display:block;font-size:clamp(25px,4vw,39px);line-height:1.3;margin:10px 0;overflow-wrap:anywhere}.question small{color:#6c7591}.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.option,.tile{padding:16px;background:white;border:2px solid #dce3ef;border-radius:16px;font-weight:700;font-size:20px;text-align:left;min-height:68px;box-shadow:0 3px 0 #e9edf5;overflow-wrap:anywhere}.option:hover:not(:disabled),.tile:hover:not(:disabled){border-color:#9776dc}.option.good,.tile.done{background:#dff7e6;border-color:#4aab74;color:#17633e;box-shadow:none}.option.bad,.tile.wrong{background:#ffe6e7;border-color:#dc7880;color:#a52b39;box-shadow:none}.option:disabled:not(.good):not(.bad){opacity:.65}.feedback{min-height:32px;margin-top:16px;font-size:18px;font-weight:800}.feedback.good{color:#16785b}.feedback.bad{color:#b23446}.match{display:grid;grid-template-columns:1fr 1fr;gap:16px}.matchcol{display:flex;flex-direction:column;gap:10px}.matchcol h3{margin:0;font-size:16px;color:#65738b}.tile{font-size:18px;min-height:66px;text-align:center;padding:12px}.tile.selected{background:#eee6ff;border-color:#8564cc;box-shadow:0 3px 0 #dcd0f8}.tile.done{opacity:.55}.bigAudio{display:inline-grid;place-items:center;width:100px;height:100px;border-radius:32px;background:#d9c9fa;color:#5333a3;font-size:43px;box-shadow:0 5px 0 #c4b2ec}.flash{min-height:230px;background:linear-gradient(135deg,#e1f8e8,#f0e9ff);border:2px solid #e4e4f2;border-radius:24px;padding:30px;text-align:center;display:grid;place-items:center;cursor:pointer}.flash strong{font-size:34px;overflow-wrap:anywhere}.flash p{font-size:20px}.result{text-align:center;padding:25px 8px}.result .medal{font-size:64px}.result h2{font-size:32px}.result strong{font-size:44px;color:var(--green)}.reviewlist{text-align:left;max-width:600px;margin:20px auto;background:#f9f5ff;padding:15px 22px;border-radius:16px}.note{font-size:14px;color:var(--muted)}footer{text-align:center;font-size:14px;color:#62758a;margin-top:28px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:700px){.shell{padding:13px}.hero{padding:20px;gap:10px}.mascot{width:68px;height:68px;font-size:44px;border-radius:18px}.stats{gap:6px}.stat{padding:10px 7px;gap:6px}.stat i{font-size:20px}.stat b{font-size:20px}.stat small{font-size:11px}.panel{padding:16px}.words{grid-template-columns:1fr}.options{grid-template-columns:1fr}.match{gap:8px}.tile{font-size:16px;padding:9px}.nav{gap:6px}.nav button{padding:9px 11px;font-size:15px}.question{padding:20px 10px}.hero p{font-size:15px}}
+</style></head><body><main class="shell"><div class="brand"><span class="brandmark">🍋</span> TRUNG TÂM TIẾNG ANH LIME</div><header class="hero"><div><div class="eyebrow">TOEFL PRIMARY • VOCABULARY QUEST</div><h1>Let's learn words!</h1><p>Học từ mới, ghép thẻ và chinh phục từng thử thách.</p></div><div class="mascot" aria-hidden="true">🦊</div></header><div class="stats"><div class="stat"><i>📚</i><div><b id="total">–</b><small>Mục từ</small></div></div><div class="stat"><i>🌟</i><div><b id="learned">0</b><small>Đã trả lời đúng</small></div></div><div class="stat"><i>🎯</i><div><b id="hard">0</b><small>Cần ôn lại</small></div></div></div><nav class="nav" id="nav" aria-label="Chế độ học"></nav><section class="panel"><div class="controls" id="settings"><label for="group">Phạm vi</label><select id="group"><option value="all">Tất cả từ vựng</option><option value="1">Nhóm 1 • Dụng cụ & vật liệu</option><option value="2">Nhóm 2 • Sự kiện & thông báo</option><option value="3">Nhóm 3 • Từ mới bổ sung</option><option value="hard">Từ sai hoặc đã đánh dấu</option></select><label for="size" id="sizelabel">Số câu</label><select id="size"><option>10</option><option selected>20</option><option>30</option><option value="all">Tất cả</option></select><label for="voice">Giọng đọc</label><select id="voice"><option value="auto">Tự động • ưu tiên Google US</option></select><button class="secondary" id="slow" aria-pressed="false">🐢 Chậm</button></div><div id="app"></div></section><footer>Trung Tâm Tiếng Anh LIME - 0976222792<br>Tiến độ lưu trên trình duyệt này. <button id="reset" style="background:none;text-decoration:underline;color:#65738b;font-size:13px">Xóa tiến độ</button></footer></main>
+<script>
+const raw=`1|screwdriver|n|tua vít
+1|measure|v|đo đạc, đo lường
+1|attach|v|gắn, đính kèm
+1|hold|v|cầm, nắm, giữ
+1|flat|n|căn hộ (chung cư)
+1|flat|adj|bằng phẳng
+1|float|v|nổi
+1|wooden|adj|bằng gỗ
+1|straight|adj|thẳng
+1|be made of|phrase|được làm từ chất liệu gì
+1|metal|n|kim loại
+1|length|n|chiều dài
+1|join|v|ghép, nối; tham gia
+1|provide|v|cung cấp
+1|shelter|n|nơi trú ẩn
+1|protect|v|bảo vệ
+1|remove|v|bỏ, loại bỏ
+1|produce|v|sản xuất, làm ra
+1|nail|n|đinh
+1|screw|n|ốc vít
+1|store|v|lưu trữ, cất giữ
+1|empty|v|làm cho trống, đổ hết ra
+1|empty|adj|trống rỗng
+1|round|adj|tròn
+1|smooth|adj|mịn, nhẵn, trơn
+1|equipment|n|dụng cụ, thiết bị
+1|cover|v|phủ, bao phủ, che hoặc đậy lại
+1|contain|v|chứa, bao gồm
+1|fill|v|làm đầy
+1|an amount of something|phrase|một lượng của thứ gì đó
+1|transparent|adj|trong suốt, nhìn xuyên qua được
+1|pour|v|đổ, rót chất lỏng
+1|prevent|v|ngăn chặn
+1|spill|v|làm đổ, làm tràn (chất lỏng)
+1|spill|n|sự đổ tràn; lượng chất bị đổ
+1|collect|v|thu thập, sưu tầm
+1|container|n|vật chứa, đồ đựng
+1|liquid|n|chất lỏng
+1|lid|n|nắp hộp, nắp vật chứa
+1|cause|v|gây ra
+1|upright|adv / adj|thẳng đứng
+1|tilt|v|nghiêng
+1|surface|n|bề mặt
+1|at least|phrase|ít nhất
+1|precisely|adv|chính xác (đồng nghĩa: exactly)
+1|exactly|adv|chính xác, đúng như vậy
+1|until|prep / conj|cho đến khi, cho đến lúc
+1|flood|n|lũ lụt
+1|saw|n|cái cưa
+1|lightning|n|tia chớp, tia sét
+1|thunder|n|sấm, tiếng sấm
+1|carpenter|n|thợ mộc
+1|switch on|phr.v|bật công tắc, bật thiết bị
+1|switch off|phr.v|tắt công tắc, tắt thiết bị
+1|belt|n|thắt lưng
+1|tool|n|công cụ, dụng cụ
+1|passport|n|hộ chiếu
+1|fasten the seatbelt|phrase|cài dây an toàn
+2|available|adj|sẵn có, có thể sử dụng
+2|show|n|chương trình biểu diễn
+2|entrance|n|lối vào
+2|stage|n|sân khấu
+2|purchase|v|mua
+2|event|n|sự kiện
+2|confirm|v|xác nhận
+2|schedule|v|sắp xếp lịch
+2|schedule|n|lịch trình
+2|invite|v|mời
+2|reserve|v|đặt trước
+2|receive|v|nhận
+2|crowded|adj|đông đúc
+2|include|v|bao gồm
+2|charge|n|khoản phí
+2|extra|adj|thêm, bổ sung
+2|information|n|thông tin
+2|remind|v|nhắc nhở, gợi nhớ
+2|suggest|v|gợi ý
+2|sign|v|ký tên
+2|instead|adv|thay vào đó
+2|require|v|đòi hỏi, yêu cầu
+2|optional|adj|không bắt buộc, tùy chọn
+2|except|prep / conj|ngoại trừ
+2|necessary|adj|cần thiết
+2|have to + V|phrase|phải làm gì
+2|certain|adj|chắc chắn; nhất định
+2|percent|n|phần trăm
+2|sign up|phr.v|đăng ký
+2|by Friday|phrase|chậm nhất vào thứ Sáu
+2|may|modal|có thể; được phép
+2|must|modal|phải, cần phải
+2|continue|v|tiếp tục (continues: dạng ngôi thứ ba số ít)
+2|cancel|v|hủy bỏ
+2|cancellation|n|sự hủy bỏ
+2|permission|n|sự cho phép
+2|deposit|n|tiền đặt cọc
+3|blade|n|lưỡi dao, lưỡi kéo
+3|stapler|n|cái dập ghim
+3|borrow|v|mượn, vay
+3|earn|v|kiếm được (tiền, phần thưởng)
+3|figure out|phr.v|tìm ra, hiểu ra, giải quyết được
+3|challenging|adj|đầy thử thách, khó khăn
+3|trustworthy|adj|đáng tin cậy
+3|secret|n / adj|bí mật; kín đáo, bí mật
+3|honest|adj|trung thực
+3|generous|adj|hào phóng, rộng lượng
+3|regularly|adv|thường xuyên, đều đặn
+3|suddenly|adv|đột nhiên
+3|enter|v|tham gia (cuộc thi); đi vào
+3|step in|phr.v|can thiệp, đứng ra giúp đỡ
+3|reach out|phr.v|đưa tay ra; chủ động liên hệ hoặc giúp đỡ
+3|look up|phr.v|nhìn lên; tra cứu
+3|save|v|tiết kiệm; lưu lại; cứu
+3|registration|n|sự đăng ký, việc đăng ký
+3|deadline|n|hạn chót
+3|harvest|n / v|vụ thu hoạch; thu hoạch
+3|mix in|phr.v|trộn thêm vào
+3|frustrated|adj|bực bội, nản lòng
+3|patience|n|sự kiên nhẫn
+3|strategy|n|chiến lược, cách thức thực hiện
+3|researcher|n|nhà nghiên cứu
+3|dye|n / v|thuốc nhuộm; nhuộm màu`;
+const data=raw.split('\n').map((s,i)=>{const [g,w,p,m]=s.split('|');return {id:i,g,w,p,m}}).sort((a,b)=>a.w.localeCompare(b.w,'en')||a.p.localeCompare(b.p));
+const $=id=>document.getElementById(id), app=$('app'); const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));const by=id=>data.find(d=>d.id===id);const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};let saved={};try{saved=JSON.parse(localStorage.getItem('lime-toefl-vocab-v1')||'{}')||{}}catch{};const record=id=>saved[id]||(saved[id]={right:0,wrong:0,flag:false,needs:false});const needs=d=>!!(saved[d.id]?.needs||saved[d.id]?.flag);function persist(){try{localStorage.setItem('lime-toefl-vocab-v1',JSON.stringify(saved))}catch{} stats()};function stats(){$('total').textContent=data.length;$('learned').textContent=data.filter(d=>saved[d.id]?.right>0).length;$('hard').textContent=data.filter(needs).length};function mark(id,ok){let r=record(id);if(ok){r.right++;r.needs=false}else{r.wrong++;r.needs=true}persist()};function flag(id){let r=record(id);r.flag=!r.flag;persist()};
+let mode='dict',letter='all',query='',session=null,slow=false,voices=[];const modes=[['dict','📖 Từ điển A–Z'],['flash','🃏 Flashcards'],['listen','🎧 Nghe chọn từ'],['match','🧩 Ghép thẻ'],['envi','🇻🇳 Chọn nghĩa'],['vien','🔤 Chọn từ'],['type','✍️ Gõ từ'],['mixed','🏆 Thử thách']];const group=()=>$('group').value;function pool(){return data.filter(d=>group()==='all'||(group()==='hard'?needs(d):d.g===group()))};function stop(){if('speechSynthesis'in window)speechSynthesis.cancel()};function loadVoices(){if(!('speechSynthesis'in window))return;let old=$('voice').value;voices=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));$('voice').innerHTML='<option value="auto">Tự động • ưu tiên Google US</option>'+voices.map((v,i)=>`<option value="${i}">${esc(v.name)} (${esc(v.lang)})</option>`).join('');if(old!=='auto'&&voices[Number(old)])$('voice').value=old};if('speechSynthesis'in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}function speak(w){if(!('speechSynthesis'in window)){alert('Trình duyệt không hỗ trợ đọc từ. Hãy thử Chrome hoặc Edge.');return}stop();let u=new SpeechSynthesisUtterance(w.replace(' + V','').replace('something','something'));let v=$('voice').value==='auto'?(voices.find(v=>/Google US English/i.test(v.name))||voices.find(v=>/en-US/i.test(v.lang)&&/natural|online|google/i.test(v.name))||voices.find(v=>/en-US/i.test(v.lang))||voices[0]):voices[Number($('voice').value)];if(v)u.voice=v;u.lang=v?.lang||'en-US';u.rate=slow?.72:.92;u.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))alert('Không phát được âm thanh. Hãy thử chọn giọng khác hoặc mở bằng Chrome/Edge.')};speechSynthesis.speak(u)};
+function nav(){ $('nav').innerHTML=modes.map(([id,name])=>`<button data-mode="${id}" class="${mode===id?'active':''}" aria-pressed="${mode===id}">${name}</button>`).join('');$('size').hidden=$('sizelabel').hidden=mode==='dict';};function setMode(m){stop();mode=m;session=null;nav();if(m==='dict')dict();else intro()};
+function dict(){let p=pool();app.innerHTML=`<h2>📚 Từ điển A–Z</h2><p class="sub">Tìm từ, nghe cách đọc và đánh dấu ⭐ những từ chưa thuộc. Từ đa nghĩa được tách theo loại từ.</p><div class="controls"><input type="search" id="search" placeholder="Tìm tiếng Anh hoặc tiếng Việt…" value="${esc(query)}"><span id="count" class="note"></span></div><div class="alphabet" id="alphabet"></div><div class="words" id="words"></div>`;let letters=['all',...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];$('alphabet').innerHTML=letters.map(l=>`<button data-letter="${l}" ${l!=='all'&&!p.some(d=>d.w[0].toUpperCase()===l)?'disabled':''} class="${letter===l?'active':''}">${l==='all'?'Tất cả':l}</button>`).join('');$('search').oninput=e=>{query=e.target.value;wordList()};wordList()};function normalize(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d')};function wordList(){let p=pool().filter(d=>(letter==='all'||d.w[0].toUpperCase()===letter)&&normalize(d.w+' '+d.m).includes(normalize(query.trim())));$('count').textContent=p.length+' mục từ';$('words').innerHTML=p.map(d=>`<div class="word"><button class="audio" data-say="${d.id}" aria-label="Nghe ${esc(d.w)}">🔊</button><div class="details"><b>${esc(d.w)}</b> <span class="tag">${esc(d.p)}</span><p>${esc(d.m)}</p></div><button class="star ${saved[d.id]?.flag?'on':''}" data-flag="${d.id}" aria-label="Đánh dấu ${esc(d.w)}" aria-pressed="${!!saved[d.id]?.flag}">${saved[d.id]?.flag?'★':'☆'}</button></div>`).join('')||'<p>Không có từ phù hợp.</p>'};
+const descriptions={flash:'Lật thẻ để xem nghĩa. Tự đánh giá mình đã nhớ hay cần luyện thêm.',listen:'Nghe từ tiếng Anh rồi chọn đúng từ vừa nghe. Có thể nghe lại bất cứ lúc nào.',match:'Chọn một thẻ tiếng Anh rồi chọn thẻ nghĩa tiếng Việt tương ứng. Mỗi lượt có tối đa 6 cặp.',envi:'Đọc từ tiếng Anh và chọn nghĩa tiếng Việt đúng.',vien:'Đọc nghĩa tiếng Việt và chọn từ tiếng Anh tương ứng.',type:'Nhìn nghĩa tiếng Việt và gõ từ hoặc cụm từ tiếng Anh.',mixed:'Trộn câu nghe, chọn nghĩa, chọn từ và gõ từ để ôn tổng hợp.'};function intro(){app.innerHTML=`<h2>${modes.find(x=>x[0]===mode)[1]}</h2><p class="sub">${descriptions[mode]}</p><div class="question"><small>READY TO PLAY?</small><strong>Let's go! 🚀</strong><p>${pool().length} mục từ trong phạm vi đã chọn</p></div><button class="primary" data-act="start" ${pool().length?'':'disabled'}>Bắt đầu luyện tập</button>${pool().length?'':'<p class="note">Chưa có từ cần ôn trong phạm vi này.</p>'}`};
+function start(only=null){stop();let p=only?only.map(by).filter(Boolean):pool();let n=only?p.length:$('size').value==='all'?p.length:Number($('size').value);let list=shuffle(p).slice(0,n);if(!list.length){intro();return}session={list,i:0,right:0,wrong:new Set(),answered:false,flipped:false,batch:null,matched:new Set(),selected:null,badPair:null,locked:false};render()};function head(){let s=session;return `<div class="qhead"><span>${mode==='match'?'Ghép cặp':'Câu'} ${Math.min(s.i+(mode==='match'?(s.matched?.size||0):1),s.list.length)}/${s.list.length}</span><span>⭐ ${s.right} đúng ngay</span></div><div class="progress" role="progressbar" aria-label="Tiến độ" aria-valuenow="${s.i}" aria-valuemax="${s.list.length}"><span style="width:${100*(s.i+(mode==='match'?(s.matched?.size||0):0))/s.list.length}%"></span></div>`};
+function choice(d,k){let meaning=k==='envi';let val=x=>meaning?x.m:x.w;let exclude=x=>x.id===d.id||x.w===d.w||x.m===d.m||((['precisely','exactly'].includes(x.w))&&(['precisely','exactly'].includes(d.w)))||((['must','have to + V'].includes(x.w))&&(['must','have to + V'].includes(d.w)))||((['include','contain'].includes(x.w))&&(['include','contain'].includes(d.w)))||((['join','enter'].includes(x.w))&&(['join','enter'].includes(d.w)));let candidates=shuffle(data.filter(x=>!exclude(x)&&x.g===d.g)).concat(shuffle(data.filter(x=>!exclude(x)&&x.g!==d.g)));let seen=new Set([val(d)]),opts=[d];for(let x of candidates){if(seen.has(val(x)))continue;seen.add(val(x));opts.push(x);if(opts.length===4)break}return shuffle(opts)};
+function render(){let s=session;if(s.i>=s.list.length){finish();return}if(mode==='match'){renderMatch();return}let d=s.list[s.i];let k=mode==='mixed'?['listen','envi','vien','type'][s.i%4]:mode;s.kind=k;let heading=head();if(k==='flash'){app.innerHTML=heading+`<div class="flash" data-act="flip" role="button" tabindex="0"><div><small>${s.flipped?'NGHĨA TIẾNG VIỆT':'ENGLISH WORD'}</small><p><strong>${esc(s.flipped?d.m:d.w)}</strong></p><span class="tag">${esc(d.p)}</span><p class="note">Chạm vào thẻ để lật</p></div></div><div class="actions"><button class="secondary" data-say="${d.id}">🔊 Nghe từ</button><button class="secondary" data-act="forgot" ${s.flipped?'':'disabled'}>😅 Chưa nhớ</button><button class="primary" data-act="remember" ${s.flipped?'':'disabled'}>😎 Đã nhớ</button></div>`;return}
+let prompt=k==='listen'?`<small>LISTEN & CHOOSE</small><p><button class="bigAudio" data-say="${d.id}" aria-label="Nghe từ cần chọn">🔊</button></p><small>Bấm để nghe từ tiếng Anh</small>`:k==='envi'?`<small>CHỌN NGHĨA TIẾNG VIỆT</small><strong>${esc(d.w)}</strong><span class="tag">${esc(d.p)}</span>`:`<small>${k==='type'?'GÕ TỪ TIẾNG ANH':'CHỌN TỪ TIẾNG ANH'}</small><strong>${esc(d.m)}</strong><span class="tag">${esc(d.p)}</span>`;
+app.innerHTML=heading+`<div class="question">${prompt}</div>`+(k==='type'?`<form id="typeform" class="controls"><input id="typing" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="Gõ từ tiếng Anh…" style="flex:1" required><button class="primary" type="submit">Kiểm tra</button></form>`:`<div class="options">${choice(d,k).map(x=>`<button class="option" data-choice="${x.id}">${esc(k==='envi'?x.m:x.w)}</button>`).join('')}</div>`)+`<div class="feedback" id="feedback" role="status" aria-live="polite"></div><div class="actions"><button class="secondary" data-act="skip" id="skip">Bỏ qua</button><button class="primary" data-act="next" id="next" disabled>Tiếp theo →</button></div>`;if(k==='type')$('typeform').onsubmit=e=>{e.preventDefault();let a=$('typing').value.trim().toLowerCase().replace(/\s+/g,' ');let correct=d.w.toLowerCase();let accepted=[correct];if(correct==='continue')accepted.push('continues');if(correct==='precisely')accepted.push('exactly');if(correct==='exactly')accepted.push('precisely');if(correct==='must')accepted.push('have to');if(correct==='have to + v')accepted.push('must');if(correct==='have to + v')accepted.push('have to','have to v');if(correct==='an amount of something')accepted.push('an amount of');answer(accepted.includes(a))};};
+function answer(ok,selected=null,skip=false){let s=session;if(!s||s.answered)return;s.answered=true;let d=s.list[s.i];mark(d.id,ok);if(ok)s.right++;else s.wrong.add(d.id);document.querySelectorAll('[data-choice]').forEach(b=>{b.disabled=true;if(Number(b.dataset.choice)===d.id)b.classList.add('good');else if(Number(b.dataset.choice)===selected)b.classList.add('bad')});if($('typing')){$('typing').disabled=true;$('typeform').querySelector('button').disabled=true};$('feedback').className='feedback '+(ok?'good':'bad');$('feedback').innerHTML=`${ok?'🎉 Chính xác!':skip?'💡 Đáp án:':'💪 Chưa đúng. Đáp án:'} <b>${esc(d.w)}</b> (${esc(d.p)}) — ${esc(d.m)} <button class="audio" data-say="${d.id}" aria-label="Nghe đáp án">🔊</button>`;$('next').disabled=false;$('skip').disabled=true};
+function advance(){session.i++;session.answered=false;session.flipped=false;render()};
+function renderMatch(){let s=session;if(!s.batch){let batch=[];let ws=new Set(),ms=new Set();for(let j=s.i;j<s.list.length&&batch.length<6;j++){let d=s.list[j];if(ws.has(d.w)||ms.has(d.m)||batch.some(x=>[['precisely','exactly'],['must','have to + V'],['include','contain'],['join','enter']].some(a=>a.includes(x.w)&&a.includes(d.w))))continue;let temp=s.list[s.i+batch.length];s.list[s.i+batch.length]=d;s.list[j]=temp;batch.push(d);ws.add(d.w);ms.add(d.m)}s.batch={left:shuffle(batch),right:shuffle(batch)};s.matched=new Set();s.selected=null;s.badPair=null;s.locked=false;s.batchWrong=new Set()};let tile=(d,side)=>`<button class="tile ${s.matched.has(d.id)?'done':''} ${s.selected?.side===side&&s.selected.id===d.id?'selected':''} ${s.badPair?.some(x=>x.side===side&&x.id===d.id)?'wrong':''}" data-tile="${d.id}" data-side="${side}" ${s.matched.has(d.id)||s.locked?'disabled':''}>${esc(side==='left'?d.w:d.m)}${side==='left'?` <span class="tag">${esc(d.p)}</span>`:''}</button>`;let complete=s.matched.size===s.batch.left.length;app.innerHTML=head()+`<h2>🧩 Match the cards!</h2><p class="sub">Chọn một thẻ ở mỗi cột. Đã ghép ${s.matched.size}/${s.batch.left.length} cặp.</p><div class="match"><div class="matchcol"><h3>ENGLISH</h3>${s.batch.left.map(d=>tile(d,'left')).join('')}</div><div class="matchcol"><h3>TIẾNG VIỆT</h3>${s.batch.right.map(d=>tile(d,'right')).join('')}</div></div><div class="feedback ${s.badPair?'bad':'good'}" role="status">${s.badPair?'Chưa đúng, thử ghép lại nhé!':complete?'🎉 Tuyệt vời! Hoàn thành lượt ghép.':s.selected?'Chọn thẻ tương ứng ở cột còn lại.':''}</div><button class="primary" data-act="matchnext" ${complete?'':'disabled'}>Tiếp theo →</button>`};function pickTile(id,side){let s=session;if(s.locked||s.matched.has(id))return;if(!s.selected||s.selected.side===side){s.selected=s.selected?.id===id&&s.selected.side===side?null:{id,side};renderMatch();return}let first=s.selected;s.selected=null;if(first.id===id){s.matched.add(id);if(!s.batchWrong.has(id)){s.right++;mark(id,true)}renderMatch()}else{let en=side==='left'?id:first.id;s.batchWrong.add(en);s.wrong.add(en);mark(en,false);s.badPair=[first,{id,side}];s.locked=true;renderMatch();setTimeout(()=>{if(session!==s)return;s.badPair=null;s.locked=false;renderMatch()},650)}};
+function finish(){let s=session;stop();let pct=Math.round(s.right/s.list.length*100);app.innerHTML=`<div class="result"><div class="medal">${pct>=80?'🏆':'🌈'}</div><h2>${pct>=80?'Amazing work!':'Keep going!'}</h2><strong>${s.right}/${s.list.length}</strong><p>Đúng ngay lần đầu • ${pct}%</p>${s.wrong.size?`<div class="reviewlist"><b>Những từ cần ôn lại (${s.wrong.size})</b>${[...s.wrong].map(id=>{let d=by(id);return `<p><b>${esc(d.w)}</b> (${esc(d.p)}) — ${esc(d.m)} <button class="audio" data-say="${id}">🔊</button></p>`}).join('')}</div>`:'<p>Không có từ sai trong lượt này!</p>'}<div class="actions" style="justify-content:center"><button class="primary" data-act="again">Luyện lượt mới</button>${s.wrong.size?'<button class="secondary" data-act="retry">Ôn lại từ sai</button>':''}<button class="secondary" data-mode="dict">Về từ điển</button></div></div>`};
+document.addEventListener('click',e=>{let b=e.target.closest('button,[data-act="flip"]');if(!b||b.disabled)return;let x=b.dataset;if(x.mode){setMode(x.mode);return}if(x.say!==undefined){speak(by(Number(x.say)).w);return}if(x.flag!==undefined){flag(Number(x.flag));wordList();return}if(x.letter){letter=x.letter;dict();return}if(x.choice!==undefined){answer(Number(x.choice)===session.list[session.i].id,Number(x.choice));return}if(x.tile!==undefined){pickTile(Number(x.tile),x.side);return}if(x.act==='start'||x.act==='again')start();else if(x.act==='retry')start([...session.wrong]);else if(x.act==='next')advance();else if(x.act==='skip')answer(false,null,true);else if(x.act==='flip'){session.flipped=!session.flipped;render()}else if(x.act==='remember'||x.act==='forgot'){let d=session.list[session.i],ok=x.act==='remember';mark(d.id,ok);if(ok)session.right++;else session.wrong.add(d.id);advance()}else if(x.act==='matchnext'){session.i+=session.batch.left.length;session.batch=null;render()}});document.addEventListener('keydown',e=>{if(e.target.matches('.flash')&&[' ','Enter'].includes(e.key)){e.preventDefault();e.target.click()}});$('group').onchange=()=>{letter='all';query='';setMode(mode)};$('size').onchange=()=>{if(mode!=='dict')setMode(mode)};$('slow').onclick=()=>{slow=!slow;$('slow').setAttribute('aria-pressed',String(slow));$('slow').textContent=slow?'🐢 Chậm ✓':'🐢 Chậm'};$('reset').onclick=()=>{if(confirm('Xóa toàn bộ tiến độ và từ đã đánh dấu trên thiết bị này?')){saved={};persist();setMode(mode)}};stats();setMode('dict');
+</script></body></html>
